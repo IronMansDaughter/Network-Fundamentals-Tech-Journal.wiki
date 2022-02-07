@@ -13,3 +13,7 @@
 [Fisher_Lab 3-1](https://docs.google.com/document/d/1nK3QDATfXW7DYxy3KEH6fdfyJT4hPlE-bNCAPkBecHo/edit)
 
   Notes: No Trouble
+
+[Fisher_Lab 4-1](https://docs.google.com/document/d/1vprn4EblbMHX9SDodbDSC1ubEw0HLR_HoarvA1LBQz0/edit)
+
+  Notes: I really enjoyed this lab and it helped me to understand networking and how everything is inter-connected a little more. I can't wait until we get to apply our knowledge on our hands on lab next week!

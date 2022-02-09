@@ -28,8 +28,7 @@ How do you set the gateway address on a workstation in Packet Tracer?
 
 How do you set the IP and subnet mask on different interfaces of a multilayer switch?
 
-    - Click on switch and go to config tab and click on interface; select which Fast Ethernet you want and enter 
-IP Address and subnet mask and then repeat for each one.
+    - Click on switch and go to config tab and click on interface; select which Fast Ethernet you want and enter IP Address and subnet mask and then repeat for each one.
 
 How do you enter simulation mode in Packet Tracer?
 

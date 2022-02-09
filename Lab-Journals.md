@@ -21,11 +21,20 @@
 [Fisher_Lab 4-2](https://docs.google.com/document/d/1-VU9Yd3sDZPmgt_n94Xo35wxSbfc7glqpfQKzua4lFE/edit)
 
   Notes: 
+
 How do you set the gateway address on a workstation in Packet Tracer?
+
     - Click on PC and to to config tab and type in gateway address.
+
 How do you set the IP and subnet mask on different interfaces of a multilayer switch?
-    - Click on switch and go to config tab and click on interface; select which Fast Ethernet you want and enter IP Address and subnet mask and then repeat for each one.
+
+    - Click on switch and go to config tab and click on interface; select which Fast Ethernet you want and enter 
+IP Address and subnet mask and then repeat for each one.
+
 How do you enter simulation mode in Packet Tracer?
+
     - Click the simulation button in the lower right corner of the screen and edit filters to how you like. 
+
 How do you set which types of packets you want to see in Simulation Mode?
+
     - You can use simulation filters by clicking on the 'Edit Filters' button and select 'ICMP'.

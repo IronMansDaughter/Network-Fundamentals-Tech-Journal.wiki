@@ -37,3 +37,17 @@ How do you enter simulation mode in Packet Tracer?
 How do you set which types of packets you want to see in Simulation Mode?
 
     - You can use simulation filters by clicking on the 'Edit Filters' button and select 'ICMP'.
+
+[Fisher_Lab 4-3](https://docs.google.com/document/d/13lJR9mXrKFKXfU8IbwNxD8F7ZXAd-i019aEAAoxAV5w/edit)
+
+  Notes:
+
+Document the use of "Simulation Mode"
+
+    -In order to use the simulation mode, simply press the 'simulation' button in the lower right corner and use this tool to capture packets traveling around your network.
+
+Document how to save configurations on routers
+
+    -In order to accomplish this, go to your router and navigate your way to the configuration tag and hit the save button; now you can safely turn off your router and feel assured that all your addresses have been saved. 
+
+

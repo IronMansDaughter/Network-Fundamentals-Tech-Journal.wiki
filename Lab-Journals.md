@@ -50,4 +50,6 @@ Document how to save configurations on routers
 
     -In order to accomplish this, go to your router and navigate your way to the configuration tag and hit the save button; now you can safely turn off your router and feel assured that all your addresses have been saved. 
 
+Enter useful Packet Tracer Tips/Tricks you pick up
 
+    -In order to speed up time within packet tracer, simply navigate your cursor to the lower left corner and click on the fast forward button; this will allow you to skip through time essentially

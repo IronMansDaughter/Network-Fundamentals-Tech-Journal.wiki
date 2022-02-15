@@ -53,3 +53,10 @@ Document how to save configurations on routers
 Enter useful Packet Tracer Tips/Tricks you pick up
 
     -In order to speed up time within packet tracer, simply navigate your cursor to the lower left corner and click on the fast forward button; this will allow you to skip through time essentially
+
+
+[Fisher_Lab 5-1](https://docs.google.com/document/d/1qy_-bPivs3J5NUcjnSPe1Q60wTflSp-xI1JG1pJg1ao/edit)
+
+Notes:
+
+    -In order to find the right router, I simply used an empty one and added the ports I need.

@@ -59,4 +59,6 @@ Enter useful Packet Tracer Tips/Tricks you pick up
 
 Notes:
 
+How did you get the right router?
+
     -In order to find the right router, I simply used an empty one and added the ports I need.

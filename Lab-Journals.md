@@ -7,11 +7,14 @@
 [Fisher_Lab 2-1](https://docs.google.com/document/d/1-RF38hSq_B5s16hTpXvZ--yR56zmzcvQzvvKt54qVUM/edit)
 
    Notes: 
+
     - This lab was about learning how to connect switches to PCs and getting a successful ping; there were no problems.
 
 [Fisher_Lab 2-2](https://docs.google.com/document/d/1RLE6IE813g6KmUutyFanHZtzXRADP-5lHH0i1wqUx0I/edit)
 
-   Notes: Just need to add more than screen captures.
+   Notes: 
+
+    - This lab taught us how to use the tool wire shark and we used this tool to track packets and specifically look at the packets sent when we pinged other PCs. The only thing that was mentioned was that I need to do more than just screen captures and actually write some info to go along with each image. 
 
 [Fisher_Lab 3-1](https://docs.google.com/document/d/1nK3QDATfXW7DYxy3KEH6fdfyJT4hPlE-bNCAPkBecHo/edit)
 

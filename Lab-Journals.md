@@ -18,11 +18,15 @@
 
 [Fisher_Lab 3-1](https://docs.google.com/document/d/1nK3QDATfXW7DYxy3KEH6fdfyJT4hPlE-bNCAPkBecHo/edit)
 
-  Notes: No Trouble
+  Notes: 
+
+    - This lab had us using Wireshark once again and we used this to learn about arp and actually see it in progress. 
 
 [Fisher_Lab 4-1](https://docs.google.com/document/d/1vprn4EblbMHX9SDodbDSC1ubEw0HLR_HoarvA1LBQz0/edit)
 
-  Notes: I really enjoyed this lab and it helped me to understand networking and how everything is inter-connected a little more. I can't wait until we get to apply our knowledge on our hands on lab next week!
+  Notes: 
+
+    - I really enjoyed this lab and it helped me to understand networking and how everything is inter-connected a little more. I can't wait until we get to apply our knowledge on our hands on lab next week!
 
 [Fisher_Lab 4-2](https://docs.google.com/document/d/1-VU9Yd3sDZPmgt_n94Xo35wxSbfc7glqpfQKzua4lFE/edit)
 

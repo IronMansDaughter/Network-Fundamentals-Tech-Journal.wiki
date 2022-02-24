@@ -72,3 +72,10 @@ Notes:
 How did you get the right router?
 
     -In order to find the right router, I simply used an empty one and added the ports I need.
+
+[Fisher_Lab 6.2](https://docs.google.com/document/d/1R4-mskN8iPU6I44iO4bYP8nOwLQlbVt309Ss7cCI76g/edit)
+
+Notes:
+
+Any difficulties?
+    - Only that I did this remote so it was hard to communicate with my team members and figure out what Ip addresses to use. 

@@ -78,4 +78,5 @@ How did you get the right router?
 Notes:
 
 Any difficulties?
+
     - Only that I did this remote so it was hard to communicate with my team members and figure out what Ip addresses to use. 

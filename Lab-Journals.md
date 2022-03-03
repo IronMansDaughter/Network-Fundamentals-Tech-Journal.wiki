@@ -80,3 +80,11 @@ Notes:
 Any difficulties?
 
     - Only that I did this remote so it was hard to communicate with my team members and figure out what Ip addresses to use. 
+
+[Fisher_Lab_7.1](https://docs.google.com/document/d/1QNLoX445pOuJdyICOOuoLoXl_lGWT0Td4BvwWvF_15k/edit)
+
+Notes:
+
+What gave you the most difficulty and what lessons learned do you wish to carry forward?
+
+    - What gave me the most trouble is organizing and figuring out what addresses go where. The lesson I'll carry forward is how I learned to subnet and do all the math properly. Once I learned it, it was pretty cool and handy. 

@@ -91,8 +91,12 @@ What gave you the most difficulty and what lessons learned do you wish to carry 
 
 [Fisher_Lab 9-1](https://docs.google.com/document/d/1s0L7DG5xF3XZPOgWH-LIUplUAOFSAjIz8w2qS4dL3V0/edit)
 
+[Fisher_Lab 9-2](https://docs.google.com/document/d/1bfe-Wdsw5WIgAVeBPazeUEJgu2OiyOdM3tfBAB9JI3M/edit)
+
 Notes:
 
 Static Routing
 
     - Static routing is pretty simple and helps to instruct the networks where to send the packets of data. To complete static routing you require the network address you want the packet to arrives at, then the network's subnet address and finally the next hop/port which is the router that the packets will have to go through. In that order you will enter that info into the CLI(Command Line Interface) using the command ip route. First you need to type enable into the interface and then hit enter and then on the next line type in config terminal. Then you can type in the ip route and the sequence of the network address, the subnet address, and then the next hop's address. Place a space in between each of the addresses when entering them into the interface; when you hit enter you will not see anything that indicates that it was successful. You simply know that it was successful because nothing went wrong, however if something occurs to be incorrect then an error message will appear informing you that there was an error. Now you should be able to have different pc's ping each other across the different networks. 
+
+

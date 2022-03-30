@@ -99,4 +99,10 @@ Static Routing
 
     - Static routing is pretty simple and helps to instruct the networks where to send the packets of data. To complete static routing you require the network address you want the packet to arrives at, then the network's subnet address and finally the next hop/port which is the router that the packets will have to go through. In that order you will enter that info into the CLI(Command Line Interface) using the command ip route. First you need to type enable into the interface and then hit enter and then on the next line type in config terminal. Then you can type in the ip route and the sequence of the network address, the subnet address, and then the next hop's address. Place a space in between each of the addresses when entering them into the interface; when you hit enter you will not see anything that indicates that it was successful. You simply know that it was successful because nothing went wrong, however if something occurs to be incorrect then an error message will appear informing you that there was an error. Now you should be able to have different pc's ping each other across the different networks. 
 
+[Fisher_Lab 10-1](https://docs.google.com/document/d/1V8EXt-sUHiQMHsDjAio7uHD7OeFyiZCdPDSSbeeR5Y4/edit)
+
+RIPv2
+
+    - RIPv2 is a form of dynamic routing. In order to accomplish these you will need to enter config mode by going in the CLI and typing "enable" then hitting enter. Then type "config terminal" and hit enter. Now in the config terminal type the command "router rip" then hit enter and then type the command "version 2" and hit enter. Then type in "network xxx.xxx.xxx.xxx" and hit enter. If you have any other networks type them in line-by-line and hit enter in between networks. 
+
 

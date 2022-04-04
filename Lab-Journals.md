@@ -105,4 +105,17 @@ RIPv2
 
     - RIPv2 is a form of dynamic routing. In order to accomplish these you will need to enter config mode by going in the CLI and typing "enable" then hitting enter. Then type "config terminal" and hit enter. Now in the config terminal type the command "router rip" then hit enter and then type the command "version 2" and hit enter. Then type in "network xxx.xxx.xxx.xxx" and hit enter. If you have any other networks type them in line-by-line and hit enter in between networks. 
 
+[Fisher_Lab 11-1](https://docs.google.com/document/d/1CUmHSl1TDqvK3T9SIET5o0y2hqFy7Mmvr2tY7sVb3lY/edit)
+
+Creating VLANs
+
+    - When creating VLANs you need to go to the config tab on the switch and clic the VLAN database section to the left. Then navigate to the top of the pop up and enter the VLAN number and name. Make sure that which ever computers you need on the same VLAN that their number's are the same, otherwise they will not be able to communicate. Then simply connect the Pcs to the switches and make sure to use the appropriate ports that you assigned them otherwise it will not function properly. 
+
+Configuring Access Ports
+
+    - When creating an access port, go to the Interface tab in the config section on the switch. Underneath the interface section click on the  Ethernet port that you need and then select access; once that has been selected then navigate to the click down button that says VLAN and has a number next to it. Click that and change the number to whichever VLAN you want to assign to that port. Access Ports only allow access to one VLAN.
+
+Configuring Trunk Ports
+
+    - In order to create a trunk port you are going to want to locate the Gigabit Ethernet port that you require. Then select trunk instead of access and this allows access to all the VLANS. These Gigabit ports are going to be connected to the switches to allow the Pcs on different networks, but in the same VLANs to communicate with each other.
 
